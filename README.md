@@ -37,7 +37,7 @@ Software Engineering student at **Carleton University** (Ottawa, graduating May 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-seydi--c-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/seydi-c)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/cat-light.svg" />
-  <img alt="A black cat eating the contribution graph" src="assets/cat-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cheikhwade07/cheikhwade07/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cheikhwade07/cheikhwade07/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/cheikhwade07/cheikhwade07/output/github-snake.svg" />
 </picture>
