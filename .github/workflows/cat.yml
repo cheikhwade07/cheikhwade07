@@ -1,12 +1,9 @@
-name: Generate 3D contribution graph
+name: Update contribution cat
 
 on:
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [".github/workflows/profile-3d.yml"]
 
 permissions:
   contents: write
@@ -14,18 +11,18 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
-      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+      - name: Render cat
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
+        run: python3 tools/cat.py ${{ github.repository_owner }}
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add -A .
-          if git commit -m "Update 3D contribution graph"; then
+          git add assets/cat-*.svg
+          if git commit -m "Update contribution cat"; then
             git push
           fi
