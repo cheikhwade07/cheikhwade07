@@ -31,7 +31,7 @@ Software Engineering student at **Carleton University** (Ottawa, graduating May 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-seydi--c-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/seydi-c)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cheikhwade07/cheikhwade07/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cheikhwade07/cheikhwade07/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/cheikhwade07/cheikhwade07/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg" />
+  <img alt="3D contribution graph" src="profile-3d-contrib/profile-green-animate.svg" />
 </picture>
