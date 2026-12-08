@@ -1,15 +1,15 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-  <img alt="Seydi Cheikh Wade, ML / AI Engineering" src="assets/banner-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v2.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v2.svg" />
+  <img alt="Seydi Cheikh Wade, ML / AI Engineering" src="assets/banner-light-v2.svg" width="100%" />
 </picture>
 
 ### Hi, I'm Seydi Cheikh 👋
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg" />
-  <img alt="Building RAG systems, training ML models, shipping FastAPI services, volleyball, music" src="assets/typing-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark-v2.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/typing-light-v2.svg" />
+  <img alt="Building RAG systems, training ML models, shipping FastAPI services, volleyball, music" src="assets/typing-light-v2.svg" />
 </picture>
 
 Software Engineering student at **Carleton University** (Ottawa, graduating May 2028), building ML systems that ship, not just notebooks. Bilingual French/English.

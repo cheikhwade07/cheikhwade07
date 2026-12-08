@@ -1,7 +1,7 @@
 """Generate the animated profile banner and typing line (light + dark).
 
 Run from the profile repo root:  python tools/make_assets.py
-Writes assets/banner-{light,dark}.svg and assets/typing-{light,dark}.svg.
+Writes assets/banner-{light,dark}-v2.svg and assets/typing-{light,dark}-v2.svg.
 """
 from pathlib import Path
 
@@ -139,6 +139,6 @@ def typing(t: dict) -> str:
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     for name, theme in THEMES.items():
-        (OUT / f"banner-{name}.svg").write_text(banner(theme), encoding="utf-8")
-        (OUT / f"typing-{name}.svg").write_text(typing(theme), encoding="utf-8")
+        (OUT / f"banner-{name}-v2.svg").write_text(banner(theme), encoding="utf-8")
+        (OUT / f"typing-{name}-v2.svg").write_text(typing(theme), encoding="utf-8")
     print("wrote", sorted(p.name for p in OUT.glob("*.svg")))
