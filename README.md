@@ -9,7 +9,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg" />
-  <img alt="Building RAG systems, training vision models, shipping FastAPI services, volleyball, Persona, manga, music" src="assets/typing-light.svg" />
+  <img alt="Building RAG systems, training ML models, shipping FastAPI services, volleyball, music" src="assets/typing-light.svg" />
 </picture>
 
 Software Engineering student at **Carleton University** (Ottawa, graduating May 2028), building ML systems that ship, not just notebooks. Bilingual French/English.

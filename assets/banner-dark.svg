@@ -25,6 +25,6 @@
 <text x="64" y="108" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="52" font-weight="700" fill="#f0f6fc">Seydi Cheikh Wade</text>
 <rect x="66" y="128" width="96" height="5" rx="2.5" fill="url(#acc)"/>
 <text x="64" y="172" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#c9d1d9">ML / AI Engineering · Software Engineering @ Carleton</text>
-<text x="64" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#8b949e">RAG · Computer Vision · FastAPI · 3x Hackathon Winner</text>
+<text x="64" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#8b949e">Machine Learning · RAG · FastAPI · 3x Hackathon Winner</text>
 </g>
 </svg>

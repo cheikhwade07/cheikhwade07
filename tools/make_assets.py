@@ -64,7 +64,7 @@ def banner(t: dict) -> str:
 <text x="64" y="108" font-family="{FONT}" font-size="52" font-weight="700" fill="{t["fg"]}">Seydi Cheikh Wade</text>
 <rect x="66" y="128" width="96" height="5" rx="2.5" fill="url(#acc)"/>
 <text x="64" y="172" font-family="{FONT}" font-size="26" font-weight="600" fill="{t["sub"]}">ML / AI Engineering · Software Engineering @ Carleton</text>
-<text x="64" y="212" font-family="{FONT}" font-size="20" fill="{t["muted"]}">RAG · Computer Vision · FastAPI · 3x Hackathon Winner</text>
+<text x="64" y="212" font-family="{FONT}" font-size="20" fill="{t["muted"]}">Machine Learning · RAG · FastAPI · 3x Hackathon Winner</text>
 </g>
 </svg>
 '''
@@ -72,11 +72,9 @@ def banner(t: dict) -> str:
 
 PHRASES = [
     "Building RAG systems...",
-    "Training vision models...",
+    "Training ML models...",
     "Shipping FastAPI services...",
     "Spiking volleyballs 🏐",
-    "Grinding Persona 🎮",
-    "Reading manga 📚",
     "Looping playlists 🎧",
 ]
 FS = 20
@@ -125,7 +123,7 @@ def typing(t: dict) -> str:
     kt = ";".join(f"{x / total:.5f}" for x in times)
     wv = ";".join(f"{w:.1f}" for w in widths)
     xv = ";".join(f"{X0 + w + 2:.1f}" for w in widths)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="600" height="36" viewBox="0 0 600 36" role="img" aria-label="Building RAG systems, training vision models, shipping FastAPI services, volleyball, Persona, manga, music">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="600" height="36" viewBox="0 0 600 36" role="img" aria-label="Building RAG systems, training ML models, shipping FastAPI services, volleyball, music">
 <defs><clipPath id="reveal"><rect x="0" y="0" height="36" width="0">
 <animate attributeName="width" values="{wv}" keyTimes="{kt}" calcMode="discrete" dur="{total:.2f}s" repeatCount="indefinite"/>
 </rect></clipPath></defs>
